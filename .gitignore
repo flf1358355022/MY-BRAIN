@@ -1,0 +1,35 @@
+# Env
+.env
+.env.local
+
+# Docker 数据卷
+.docker-data/
+
+# 日志
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Node (前端如有)
+node_modules/
+
+# Meilisearch dump
+*.dump
+
+# 临时
+tmp/
+.tmp/

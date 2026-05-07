@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🧠 MY-BRAIN — 个人 AI 知识库</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- 背景网格 + 光晕 -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow-cyan"></div>
+  <div class="bg-glow bg-glow-magenta"></div>
+
+  <!-- 顶部 -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">🧠</span>
+      <span class="brand-text">MY-BRAIN</span>
+      <span class="brand-sub">个人 AI 知识库</span>
+    </div>
+    <div class="search-box">
+      <input id="search-input" type="text" placeholder="🔍 搜索笔记...（按 Enter）" autocomplete="off" />
+    </div>
+    <div class="topbar-actions">
+      <a href="https://github.com/flf1358355022/MY-BRAIN" target="_blank" class="btn-ghost">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 第一屏：核心数据 -->
+    <section class="hero">
+      <div class="hero-title">
+        <span class="hero-eyebrow">// AI · NEURAL · KNOWLEDGE</span>
+        <h1>你的<span class="accent-cyan">第二大脑</span>，<br>由 AI 自动喂养。</h1>
+      </div>
+      <div class="hero-stats" id="hero-stats">
+        <div class="stat-card">
+          <div class="stat-num" data-key="total">--</div>
+          <div class="stat-label">笔记总数</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num accent-cyan" data-key="this_month">--</div>
+          <div class="stat-label">本月新增</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num accent-magenta" data-key="today">--</div>
+          <div class="stat-label">今日新增</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" data-key="ai_chats">--</div>
+          <div class="stat-label">AI 对话沉淀</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 搜索结果 -->
+    <section id="search-results" class="panel hidden">
+      <div class="panel-head">
+        <h2>搜索结果 <span id="search-count" class="muted"></span></h2>
+        <button class="btn-ghost" id="search-close">✕ 关闭</button>
+      </div>
+      <ul id="search-list" class="note-list"></ul>
+    </section>
+
+    <!-- 中段：最近笔记 + 项目 -->
+    <section class="grid-2">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>🔥 最近笔记</h2>
+          <a href="#" class="btn-ghost" id="refresh-recent">⟳ 刷新</a>
+        </div>
+        <ul id="recent-list" class="note-list">
+          <li class="muted">加载中...</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>📁 活跃项目</h2>
+        </div>
+        <ul id="project-list" class="project-list">
+          <li class="muted">加载中...</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 标签云 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>🏷️ 标签云</h2>
+      </div>
+      <div id="tag-cloud" class="tag-cloud">
+        <span class="muted">加载中...</span>
+      </div>
+    </section>
+
+    <!-- 笔记详情 modal -->
+    <div id="note-modal" class="modal hidden">
+      <div class="modal-backdrop"></div>
+      <div class="modal-body">
+        <div class="modal-head">
+          <h2 id="modal-title">--</h2>
+          <button class="btn-ghost" id="modal-close">✕</button>
+        </div>
+        <div class="modal-meta" id="modal-meta"></div>
+        <pre id="modal-content" class="modal-content"></pre>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>MY-BRAIN v1.0 · 本地优先 · AI 原生 · Markdown 永远是你的</span>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
